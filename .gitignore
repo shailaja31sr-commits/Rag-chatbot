@@ -1,0 +1,6 @@
+venv/
+.env
+.idea/
+*.iml
+__pycache__/
+*.pyc
